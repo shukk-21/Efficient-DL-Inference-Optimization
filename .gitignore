@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Deep Learning datasets & model weights
+data/
+datasets/
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
